@@ -173,6 +173,7 @@ Backspace стирает клетку целиком через `fb_draw_rect`, 
 - `tools/` - Скрипты сборки и отладки (`embed.py`, `qemu_typer.py`, шрифтовые утилиты)
 - `build/` - Build output
 - `iso/` - ISO image files
+- `j2me/` - Voder OS Mini: Java ME (MIDP 1.0) тетрис/шелл для старых телефонов
 
 `kernel/init_elf.h` генерируется автоматически из `userspace/*.elf` правилом в
 Makefile (`tools/embed.py`), вручную его править не нужно.
