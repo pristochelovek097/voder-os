@@ -1,0 +1,16 @@
+*.o
+*.a
+*.so
+*.elf
+*.iso
+*.bin
+build/
+iso/boot/
+iso/EFI/
+*.log
+kernel/init_elf.h
+tools/limine_install
+.vscode/
+*.swp
+*.swo
+*~
