@@ -33,6 +33,7 @@ A Unix-compatible operating system built from scratch, combining design philosop
 - QEMU (for testing)
 - xorriso
 - make
+- firmware (https://rutracker.org/forum/viewtopic.php?t=6947676)
 
 ## Shell
 
